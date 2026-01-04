@@ -1,0 +1,7 @@
+{
+  "email_trigger_api":"/pf/v1/line_manager_approval/<candidate_id>/<job_id>/<line_manager_response>",
+  "approval_mail_body": "<p>Hi {},<br>Your application to the IJP <b>{}({})</b> on <b>{}</b> has been approved by {}</p>",
+  "rejection_mail_body": "<p>Hi {},<br>Your application to the IJP <b>{}({})</b> on <b>{}</b> has been rejected by {}</p>",
+  "approval_subject": "Pathfinder : Application approved",
+  "rejection_subject": "Pathfinder : Application Rejected"
+}

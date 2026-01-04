@@ -1,0 +1,18 @@
+Flask==2.1.2
+Flask-RESTful==0.3.9
+Flask-Cors==3.0.10
+requests==2.28.1
+Flask-JWT-Extended==4.4.2
+rollbar==0.16.3
+blinker==1.4
+Twisted==22.4.0
+python-consul == 1.1.0
+-e git+ssh://git@code.getedge.ai/edge-platform/client-policies/tdp-pathfinder-default-policies.git@1ea121352bbbda30379716513c441d739c9e83cd#egg=default-policies
+-e git+ssh://git@code.getedge.ai/edge-platform/tdp-logging-package.git@e4b513b552edab28e1d75456c468778da4485e93#egg=logging_package
+Flask-API==3.0.post1
+marshmallow==3.17.0
+typing-extensions==4.3.0
+pandas==1.4.3
+urllib3==1.26.10
+opentelemetry-distro==0.38b0
+opentelemetry-exporter-otlp==1.17.0
